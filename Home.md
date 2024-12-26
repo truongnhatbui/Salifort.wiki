@@ -16,6 +16,10 @@ As a specialist in data analysis, the leadership team leaves it up to you to cho
 
 For any approach, you’ll need to analyze the key factors driving employee turnover, build an effective model, and share recommendations for next steps with the leadership team. 
 
+# PACE Strategy Document 
+
+[PACE Strategy](https://docs.google.com/document/d/1XD3vFN-MAYb9j5SDWy8y0t3oCNNy7xXS6pMH1B4ztw4/template/preview?resourcekey=0-520DWzlIK2QzrGPEYMjcYA)
+
 # Executive Summary 
 
 [Employee Retention Project](https://docs.google.com/presentation/d/1JGNz3YoaPo2flSX0uy5AtQ65Q8o3KhqqZh2QREDZJOg/template/preview?resourcekey=0-qZS9JUG-yCOyrZ4eTn3uNA#slide=id.g1512140ae02_0_134)
