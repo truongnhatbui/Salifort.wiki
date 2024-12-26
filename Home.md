@@ -23,3 +23,15 @@ For any approach, you’ll need to analyze the key factors driving employee turn
 # Executive Summary 
 
 [Employee Retention Project](https://docs.google.com/presentation/d/1JGNz3YoaPo2flSX0uy5AtQ65Q8o3KhqqZh2QREDZJOg/template/preview?resourcekey=0-qZS9JUG-yCOyrZ4eTn3uNA#slide=id.g1512140ae02_0_134)
+
+# Data Dictionary
+
+This project uses a dataset called HR_capstone_dataset.csv. It represents 10 columns of self-reported information from employees of a fictitious multinational vehicle manufacturing corporation. 
+
+The dataset contains:
+
+14,999 rows – each row is a different employee’s self-reported information
+
+10 columns
+The dataset can be found on 
+[Kaggle](https://www.kaggle.com/datasets/mfaisalqureshi/hr-analytics-and-job-prediction)
