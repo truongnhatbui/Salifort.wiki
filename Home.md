@@ -15,3 +15,7 @@ Next, the leadership team asks you to analyze the survey data and come up with i
 As a specialist in data analysis, the leadership team leaves it up to you to choose an approach for building the most effective model to predict employee departure. For example, you could build and evaluate a statistical model such as logistic regression. Or, you could build and evaluate machine learning models such as decision tree, random forest, and XGBoost. Or, you could choose to deploy both statistical and machine learning models. 
 
 For any approach, you’ll need to analyze the key factors driving employee turnover, build an effective model, and share recommendations for next steps with the leadership team. 
+
+# Executive Summary 
+
+[Employee Retention Project](https://docs.google.com/presentation/d/1JGNz3YoaPo2flSX0uy5AtQ65Q8o3KhqqZh2QREDZJOg/template/preview?resourcekey=0-qZS9JUG-yCOyrZ4eTn3uNA#slide=id.g1512140ae02_0_134)
